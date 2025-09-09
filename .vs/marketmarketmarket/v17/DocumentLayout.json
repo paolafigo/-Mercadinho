@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "X:\\Users\\alvar\\OneDrive\\Documentos\\ADS - Paola\\c#\\projetos\\.vs\\projetos\\marketmarketmarket\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B794073-E178-4283-A80D-6AB0D43035A9}|marketmarketmarket\\marketmarketmarket.csproj|x:\\users\\alvar\\onedrive\\documentos\\ads - paola\\c#\\projetos\\.vs\\projetos\\marketmarketmarket\\marketmarketmarket\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B794073-E178-4283-A80D-6AB0D43035A9}|marketmarketmarket\\marketmarketmarket.csproj|solutionrelative:marketmarketmarket\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "X:\\Users\\alvar\\OneDrive\\Documentos\\ADS - Paola\\c#\\projetos\\.vs\\projetos\\marketmarketmarket\\marketmarketmarket\\Program.cs",
+              "RelativeDocumentMoniker": "marketmarketmarket\\Program.cs",
+              "ToolTip": "X:\\Users\\alvar\\OneDrive\\Documentos\\ADS - Paola\\c#\\projetos\\.vs\\projetos\\marketmarketmarket\\marketmarketmarket\\Program.cs",
+              "RelativeToolTip": "marketmarketmarket\\Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAASwFwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T15:49:08.084Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

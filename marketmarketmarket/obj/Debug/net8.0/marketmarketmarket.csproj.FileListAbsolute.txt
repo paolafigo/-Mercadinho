@@ -1,0 +1,14 @@
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\obj\Debug\net8.0\marketmarketmarket.GeneratedMSBuildEditorConfig.editorconfig
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\obj\Debug\net8.0\marketmarketmarket.AssemblyInfoInputs.cache
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\obj\Debug\net8.0\marketmarketmarket.AssemblyInfo.cs
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\obj\Debug\net8.0\marketmarketmarket.csproj.CoreCompileInputs.cache
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\bin\Debug\net8.0\marketmarketmarket.exe
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\bin\Debug\net8.0\marketmarketmarket.deps.json
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\bin\Debug\net8.0\marketmarketmarket.runtimeconfig.json
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\bin\Debug\net8.0\marketmarketmarket.dll
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\bin\Debug\net8.0\marketmarketmarket.pdb
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\obj\Debug\net8.0\marketmarketmarket.dll
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\obj\Debug\net8.0\refint\marketmarketmarket.dll
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\obj\Debug\net8.0\marketmarketmarket.pdb
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\obj\Debug\net8.0\marketmarketmarket.genruntimeconfig.cache
+X:\Users\alvar\OneDrive\Documentos\ADS - Paola\c#\projetos\.vs\projetos\marketmarketmarket\marketmarketmarket\obj\Debug\net8.0\ref\marketmarketmarket.dll
